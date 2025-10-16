@@ -7,5 +7,5 @@ dataframe = pd.read_csv("color_srgb.csv")
 dataframe.to_parquet("color_srgb.csv.parquet")
 
 # Step 4: Verify it worked by reading the parquet file back
-df_check = pd.read_parquet("color_srgb.csv.parquet")
-print(df_check.head())  # Shows the first 5 rows
+dataframe_check = pd.read_parquet("color_srgb.csv.parquet")
+print(dataframe_check.head())  # Shows the first 5 rows
