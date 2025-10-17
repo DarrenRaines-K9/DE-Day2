@@ -1,5 +1,11 @@
 import pandas as pd
 
-url = "https://people.sc.fsu.edu/~jburkardt/data/csv/hw_200.csv"
-dataframe = pd.read_csv(url)
-print(dataframe.head())
+
+def read_csv():
+    url = "color_srgb.csv"
+
+    colors = pd.read_csv(url)
+    print(colors.head())  # Display the first few rows of the dataframe
+
+
+read_csv()
